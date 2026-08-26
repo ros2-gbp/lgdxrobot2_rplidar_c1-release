@@ -1,0 +1,12 @@
+Source: ros-jazzy-lgdx-rplidar-c1
+Section: misc
+Priority: optional
+Maintainer: "LGDXRobot" <info@bristolgram.uk>
+Build-Depends: debhelper (>= 9.0.0), libboost-all-dev, ros-jazzy-ament-cmake, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-ros-workspace
+Homepage: https://lgdxrobot.uk/lgdxrobot2
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-lgdx-rplidar-c1
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libboost-all-dev, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-ros-workspace
+Description: Lyrical RPLIDAR C1 ROS 2 wrapper for LGDXRobot2
